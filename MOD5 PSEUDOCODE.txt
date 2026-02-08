@@ -1,0 +1,29 @@
+START
+
+DECLARE string userInput
+DECLARE string line
+DECLARE string fileContents
+
+PROMPT user to enter text
+READ userInput (entire line)
+
+OPEN CSC450_CT5_mod5.txt in append mode
+WRITE userInput to file
+CLOSE file
+
+OPEN CSC450_CT5_mod5.txt in read mode
+WHILE not end of file
+    READ line
+    ADD line and newline to fileContents
+END WHILE
+CLOSE file
+
+REVERSE all characters in fileContents
+
+OPEN CSC450-mod5-reverse.txt in write mode
+WRITE reversed contents to file
+CLOSE file
+
+DISPLAY success message
+
+END
